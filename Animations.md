@@ -8,9 +8,9 @@ You can also use an Animation as a timer, by setting the Animation's OnFinished 
 
 ## Defined Methods
 * [duration = Animation:GetDuration()](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/GetDuration) - Returns the time for the animation to progress from start to finish
-* [elapsed = Animation:GetElapsed()](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/GetElapsed) - Returns the amount of time since the animation began playing
-* [delay = Animation:GetEndDelay()](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/GetEndDelay) - Returns the amount of time the animation delays after finishing
-* [order = Animation:GetOrder()](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/GetOrder) - Returns the order of the animation within its parent group
+* [elapsed = Animation:GetElapsed()](https://github.com/laytya/AnimationGroup/wiki/Animation:GetElapsed) - Returns the amount of time since the animation began playing
+* [delay = Animation:GetEndDelay()](https://github.com/laytya/AnimationGroup/wiki/Animation:GetEndDelay) - Returns the amount of time the animation delays after finishing
+* [order = Animation:GetOrder()](https://github.com/laytya/AnimationGroup/wiki/Animation:GetOrder) - Returns the order of the animation within its parent group
 * [progress = Animation:GetProgress()](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/GetProgress) - Returns the progress of an animation, ignoring smoothing effects
 * [region = Animation:GetRegionParent()](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/GetRegionParent) - Returns the `Region` object on which the animation operates
 * [progress = Animation:GetSmoothProgress()](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/GetSmoothProgress) - Returns the progress of the animation (ignoring start and end delay)
