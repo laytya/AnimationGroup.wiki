@@ -1,11 +1,8 @@
-[Alpha](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/Alpha)
+## [Alpha](https://github.com/laytya/AnimationGroup/wiki/Alpha)
 
 * [change = Alpha:GetChange()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/Alpha/GetChange) - Returns the animation's amount of alpha (opacity) change
-
 * [duration = Alpha:GetDuration()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/Animation/GetDuration) - Returns the time for the animation to progress from start to finish
-
 * [elapsed = Alpha:GetElapsed()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/Animation/GetElapsed) - Returns the amount of time since the animation began playing
-
 * [delay = Alpha:GetEndDelay()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/Animation/GetEndDelay) - Returns the amount of time the animation delays after finishing
 * [Alpha:GetFromAlpha()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/Alpha/GetFromAlpha) - This function is not yet documented
 * [name = Alpha:GetName()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/UIObject/GetName) - Returns the widget object's name
@@ -46,7 +43,7 @@
 * [Alpha:SetToAlpha()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/Alpha/SetToAlpha) - This function is not yet documented
 * [Alpha:Stop()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/Animation/Stop) - Stops the animation
 
-[Animation](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/Animation)
+## [Animation](https://github.com/laytya/AnimationGroup/wiki/Animations)
 
 * [duration = Animation:GetDuration()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/Animation/GetDuration) - Returns the time for the animation to progress from start to finish
 * [elapsed = Animation:GetElapsed()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/Animation/GetElapsed) - Returns the amount of time since the animation began playing
@@ -85,7 +82,7 @@
 * [Animation:SetTargetKey(key)](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/Animation/SetTargetKey) - Sets the animation to manipulate a particular child member of its target
 * [Animation:Stop()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/Animation/Stop) - Stops the animation
 
-[AnimationGroup](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/AnimationGroup)
+## [AnimationGroup](https://github.com/laytya/AnimationGroup/wiki/AnimationGroup)
 
 * [animation = AnimationGroup:CreateAnimation("animationType" [, "name" [, "inheritsFrom"]])](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/AnimationGroup/CreateAnimation) - Creates an Animation as a child of this group
 * [AnimationGroup:Finish()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/AnimationGroup/Finish) - Causes animations within the group to complete and stop
