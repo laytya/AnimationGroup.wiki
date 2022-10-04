@@ -5,7 +5,7 @@ An Animation in a group has an order from 1 to 100, which determines when it pla
 An AnimationGroup can also be set to loop, either repeating from the beginning or playing backward back to the beginning. An AnimationGroup has an OnLoop handler that allows you to call your own code back whenever a loop completes. The :Finish() method stops the animation after the current loop has completed, rather than immediately.
 
 ## Defined Methods
-* [animation = AnimationGroup:CreateAnimation("animationType" [, "name" [, "inheritsFrom"]])](http://web.archive.org/web/20170822150326/http://wowprogramming.com/docs/widgets/AnimationGroup/CreateAnimation) - Creates an Animation as a child of this group
+* [animation = AnimationGroup:CreateAnimation("animationType" [, "name" [, "inheritsFrom"]])](https://github.com/laytya/AnimationGroup/wiki/AnimationGroup-CreateAnimation) - Creates an Animation as a child of this group
 * [AnimationGroup:Finish()](http://web.archive.org/web/20170822150326/http://wowprogramming.com/docs/widgets/AnimationGroup/Finish) - Causes animations within the group to complete and stop
 * [... = AnimationGroup:GetAnimations()](http://web.archive.org/web/20170822150326/http://wowprogramming.com/docs/widgets/AnimationGroup/GetAnimations) - Returns a list of animations belonging to the group
 * [duration = AnimationGroup:GetDuration()](http://web.archive.org/web/20170822150326/http://wowprogramming.com/docs/widgets/AnimationGroup/GetDuration) - Returns the duration of a single loop cycle for the group, as determined by its child animations
