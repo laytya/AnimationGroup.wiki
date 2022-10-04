@@ -16,7 +16,7 @@ animation = AnimationGroup:CreateAnimation("animationType" [, "name" [, "inherit
 
 ## Returns
 
-`animation` - [Animation](https://github.com/laytya/AnimationGroup/wiki/Animation"UIOBJECT Animation") - The created animation widget.
+`animation` - [Animation](https://github.com/laytya/AnimationGroup/wiki/Animation "UIOBJECT Animation") - The created animation widget.
 
 
 ## References
