@@ -12,6 +12,7 @@ smoothProgress - Progress of the animation: between 0.0 (at start) and 1.0 (at e
 
 ## Example
 
+![API_Animation_SetSmoothProgress](https://user-images.githubusercontent.com/20452393/193810825-68e36f08-962e-4d0e-aa1f-de5dd8f6e856.gif)
 
 ```
 -- Create a Button with a significant bounce effect.
