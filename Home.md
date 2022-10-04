@@ -84,7 +84,7 @@
 
 ## [AnimationGroup](https://github.com/laytya/AnimationGroup/wiki/AnimationGroup)
 
-* [animation = AnimationGroup:CreateAnimation("animationType" [, "name" [, "inheritsFrom"]])](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/AnimationGroup/CreateAnimation) - Creates an Animation as a child of this group
+* [animation = AnimationGroup:CreateAnimation("animationType" [, "name" [, "inheritsFrom"]])](https://github.com/laytya/AnimationGroup/wiki/AnimationGroup-CreateAnimation) - Creates an Animation as a child of this group
 * [AnimationGroup:Finish()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/AnimationGroup/Finish) - Causes animations within the group to complete and stop
 * [... = AnimationGroup:GetAnimations()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/AnimationGroup/GetAnimations) - Returns a list of animations belonging to the group
 * [duration = AnimationGroup:GetDuration()](http://web.archive.org/web/20170828100324/http://wowprogramming.com/docs/widgets/AnimationGroup/GetDuration) - Returns the duration of a single loop cycle for the group, as determined by its child animations
