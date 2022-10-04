@@ -29,8 +29,8 @@ You can also use an Animation as a timer, by setting the Animation's OnFinished 
 * [Animation:SetEndDelay(delay)](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/SetEndDelay) - Sets the amount of time for the animation to delay after finishing
 * [Animation:SetOrder(order)](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/SetOrder) - Sets the order for the animation to play within its parent group
 * [Animation:SetParent(animGroup) or Animation:SetParent("animGroupName")](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/SetParent) - Sets the parent for the animation
-* [Animation:SetSmoothProgress()](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/SetSmoothProgress) - This function is not yet documented
-* [Animation:SetSmoothing("smoothType")](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/SetSmoothing) - Sets the smoothing type for the animation
+* [Animation:SetSmoothProgress()](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/SetSmoothProgress) - Sets the smooth progress for an animation.
+* [Animation:SetSmoothing("smoothType")](https://github.com/laytya/AnimationGroup/wiki/Animation-SetSmoothProgress) - Sets the smoothing type for the animation
 * [Animation:SetStartDelay(delay)](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/SetStartDelay) - Sets the amount of time for the animation to delay before its progress begins
 * [Animation:SetTarget(region)](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/SetTarget) - Sets the region affected by this animation
 * [Animation:SetTargetKey(key)](http://web.archive.org/web/20170827163829/http://wowprogramming.com/docs/widgets/Animation/SetTargetKey) - Sets the animation to manipulate a particular child member of its target
